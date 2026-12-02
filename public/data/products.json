@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T07:54:20Z",
+  "generated_at": "2026-12-02T13:48:02Z",
   "products": [
     {
       "id": "MLM3041581530",
       "title": "Kit De Bandas Elásticas De Resistencia 150lb Ligas Ejercicio",
-      "price": 274.73,
+      "price": 252.8,
       "currency": "MXN",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_860646-CBT76543881547_052024-V.webp",
       "permalink": "https://articulo.mercadolibre.com.mx/MLM-3041581530-kit-de-bandas-elasticas-de-resistencia-150lb-ligas-ejercicio-_JM",
@@ -16,7 +16,7 @@
       "condition": null,
       "seller_id": null,
       "official_store_id": null,
-      "updated_at": "2026-11-27T08:40:13Z"
+      "updated_at": "2026-12-02T13:48:02Z"
     },
     {
       "id": "MLM1489110777",
@@ -53,7 +53,7 @@
     {
       "id": "MLM3046350181",
       "title": "Cuerdas Para Saltar Y Para Brincar 4pzs Ejercicio Gimnasio",
-      "price": 215.27,
+      "price": 217.03,
       "currency": "MXN",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_820889-CBT118272628794_102026-V-cuerdas-para-saltar-y-para-brincar-4pzs-ejercicio-gimnasio.webp",
       "permalink": "https://articulo.mercadolibre.com.mx/MLM-3046350181-cuerdas-para-saltar-y-para-brincar-4pzs-ejercicio-gimnasio-_JM",
@@ -64,7 +64,7 @@
       "condition": null,
       "seller_id": null,
       "official_store_id": null,
-      "updated_at": "2026-11-28T07:54:20Z"
+      "updated_at": "2026-12-02T13:48:02Z"
     },
     {
       "id": "MLM2869967750",
@@ -85,7 +85,7 @@
     {
       "id": "MLM60723173",
       "title": "Sistema de Suspensión para Entrenamiento de Resistencia con Correas Ajustables de Lona y Anclaje",
-      "price": 406.43,
+      "price": 424.43,
       "currency": "MXN",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_755040-MLA99443802884_112025-V.webp",
       "permalink": "https://www.mercadolibre.com.mx/sistema-de-suspension-para-entrenamiento-de-resistencia-con-correas-ajustables-de-lona-y-anclaje/p/MLM60723173",
@@ -96,12 +96,12 @@
       "condition": null,
       "seller_id": null,
       "official_store_id": null,
-      "updated_at": "2026-11-27T08:40:13Z"
+      "updated_at": "2026-12-02T13:48:02Z"
     },
     {
       "id": "MLM2491590981",
       "title": "Banco Escalon De Ejercicio, Step Rutinas Aerobics Ajustable.",
-      "price": 397,
+      "price": 409.5,
       "currency": "MXN",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_942932-MLM119879961453_102026-V.webp",
       "permalink": "https://articulo.mercadolibre.com.mx/MLM-2491590981-banco-escalon-de-ejercicio-step-rutinas-aerobics-ajustable-_JM",
@@ -112,7 +112,7 @@
       "condition": null,
       "seller_id": null,
       "official_store_id": null,
-      "updated_at": "2026-11-27T21:21:01Z"
+      "updated_at": "2026-12-02T13:48:02Z"
     },
     {
       "id": "MLM51400202",
@@ -145,22 +145,6 @@
       "seller_id": null,
       "official_store_id": null,
       "updated_at": "2026-11-18T07:34:18Z"
-    },
-    {
-      "id": "MLM52220917",
-      "title": "Balón Medicinal De Entrenamiento Crossfit Reforzado 4 Kg Negro",
-      "price": 239,
-      "currency": "MXN",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_996048-MLA111032730780_052026-V.webp",
-      "permalink": "https://www.mercadolibre.com.mx/balon-medicinal-de-entrenamiento-crossfit-reforzado-4-kg-negro/p/MLM52220917",
-      "affiliate_url": "https://meli.la/1b9bm3Q",
-      "category": "fitness",
-      "available": true,
-      "status": "active",
-      "condition": null,
-      "seller_id": null,
-      "official_store_id": null,
-      "updated_at": "2026-11-12T19:57:53Z"
     },
     {
       "id": "MLM2570415307",
@@ -197,7 +181,7 @@
     {
       "id": "MLM63135636",
       "title": "Caminadora Eléctrica Walking Pad 2 Niveles Control Remoto Negro",
-      "price": 1799,
+      "price": 1899,
       "currency": "MXN",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_964301-MLA120041035136_112026-V.webp",
       "permalink": "https://www.mercadolibre.com.mx/caminadora-electrica-walking-pad-2-niveles-control-remoto-negro/p/MLM63135636",
@@ -208,7 +192,7 @@
       "condition": null,
       "seller_id": null,
       "official_store_id": null,
-      "updated_at": "2026-11-28T07:54:20Z"
+      "updated_at": "2026-12-02T13:48:02Z"
     }
   ]
 }
